@@ -1,0 +1,400 @@
+{
+  "_help": "Each entry is one publication. type must be one of the category ids below. access: open | closed. Your name is highlighted automatically. Optional links: publisher, researchgate. Titles and source may contain <i>...</i>. Order inside a category: newest year first; same-year entries keep the order written here.",
+  "categories": [
+    {
+      "id": "article",
+      "title": {
+        "en": "Research Articles",
+        "es": "Artículos de investigación"
+      },
+      "filter": {
+        "en": "Research Articles",
+        "es": "Artículos de investigación"
+      }
+    },
+    {
+      "id": "book",
+      "title": {
+        "en": "Books, Book Chapters & Sections",
+        "es": "Libros, capítulos y secciones"
+      },
+      "filter": {
+        "en": "Books & Chapters",
+        "es": "Libros y capítulos"
+      }
+    },
+    {
+      "id": "preprint",
+      "title": {
+        "en": "Preprints",
+        "es": "Preprints"
+      },
+      "filter": {
+        "en": "Preprints",
+        "es": "Preprints"
+      }
+    },
+    {
+      "id": "outreach",
+      "title": {
+        "en": "Outreach Articles",
+        "es": "Artículos de divulgación"
+      },
+      "filter": {
+        "en": "Outreach",
+        "es": "Divulgación"
+      }
+    },
+    {
+      "id": "key",
+      "title": {
+        "en": "Taxonomic Keys",
+        "es": "Claves taxonómicas"
+      },
+      "filter": {
+        "en": "Taxonomic Keys",
+        "es": "Claves taxonómicas"
+      }
+    }
+  ],
+  "publications": [
+    {
+      "type": "article",
+      "year": 2026,
+      "access": "closed",
+      "title": "Taxonomy, morphology and distribution of snail-eating snakes (Dipsadidae: <i>Dipsas</i>) from Colombia.",
+      "authors": "García-Cobos, D., Salazar-Guzman, A. M., Herrera-Alzate, J. F., Castaño-Bernal, N., Castillo-Ramírez, M., Venegas-Valencia, K., Galeano, S. P. & Vásquez-Restrepo, J. D.",
+      "source": "Journal of Natural History, 60(13–16):719–746.",
+      "publisher": "https://doi.org/10.1080/00222933.2026.2632173",
+      "researchgate": "https://www.researchgate.net/publication/403125460"
+    },
+    {
+      "type": "article",
+      "year": 2026,
+      "access": "closed",
+      "title": "Taxonomic, geographic, and phylogenetic patterns in the conservation status of the squamate reptiles (Reptilia: Squamata) of Colombia.",
+      "authors": "Vásquez-Restrepo, J.D. & García-Cobos, D.",
+      "source": "Biodiversity and Conservation, 35:20.",
+      "publisher": "https://doi.org/10.1007/s10531-025-03202-x",
+      "researchgate": "https://www.researchgate.net/publication/399155085"
+    },
+    {
+      "type": "article",
+      "year": 2026,
+      "access": "open",
+      "title": "Too big to miss: body size biases in tetrapod species descriptions and their implications for conservation.",
+      "authors": "Vásquez-Restrepo, J.D.",
+      "source": "Oikos, 2026: e11904.",
+      "publisher": "https://doi.org/10.1002/oik.11904",
+      "researchgate": "https://www.researchgate.net/publication/397608001"
+    },
+    {
+      "type": "article",
+      "year": 2025,
+      "access": "open",
+      "title": "A new species of hedgehog-lizard of the genus <i>Echinosaura</i> (Squamata: Gymnophthalmidae) from Colombia and Panama with a reevaluation of the conservation status of the genus.",
+      "authors": "Vásquez-Restrepo, J.D. & Daza, J. M.",
+      "source": "Zootaxa, 5583(1): 128–142.",
+      "publisher": "https://doi.org/10.11646/zootaxa.5583.1.7",
+      "researchgate": "https://www.researchgate.net/publication/388527814"
+    },
+    {
+      "type": "article",
+      "year": 2024,
+      "access": "open",
+      "title": "Once upon a time: exploring the biogeographic history of the largest endemic lizard family in the Neotropics (Squamata: Gymnophthalmidae).",
+      "authors": "Vásquez-Restrepo, J. D., Ribeiro-Júnior, M. A. & Sánchez-Pacheco, S. J.",
+      "source": "Biological Journal of the Linnean Society, 143(1): blae080.",
+      "publisher": "https://doi.org/10.1093/biolinnean/blae080",
+      "researchgate": "https://www.researchgate.net/publication/384013488"
+    },
+    {
+      "type": "article",
+      "year": 2024,
+      "access": "open",
+      "title": "Implications of human–wildlife conflict on the diet of an endangered avian top predator in the northern Andes.",
+      "authors": "Restrepo-Cardona, J. S., Kohn, S., Renjifo, L. M., Vásquez-Restrepo, J. D., et al.",
+      "source": "Scientific Reports, 14: e13077.",
+      "publisher": "https://doi.org/10.1038/s41598-024-63947-3",
+      "researchgate": "https://www.researchgate.net/publication/381225980"
+    },
+    {
+      "type": "article",
+      "year": 2024,
+      "access": "open",
+      "title": "On the validity of the recently described northern green anaconda <i>Eunectes akayima</i> (Squamata, Serpentes).",
+      "authors": "Vásquez-Restrepo, J. D., Alfonso-Rojas, A. & Palacios-Aguilar, R.",
+      "source": "Bionomia, 37: 1–7.",
+      "publisher": "https://doi.org/10.11646/bionomina.37.1.1",
+      "researchgate": "https://www.researchgate.net/publication/378970904"
+    },
+    {
+      "type": "article",
+      "year": 2024,
+      "access": "open",
+      "title": "Alice in Lizardland: exploring the spatio-temporal speciation and morphological evolutionary rates in the highly-diverse microteiid lizards (Squamata: Gymnophthalmidae).",
+      "authors": "Vásquez-Restrepo, J. D. & Diago-Toro, M. F.",
+      "source": "Biological Journal of the Linnean Society, 142(2): 208–219.",
+      "publisher": "https://doi.org/10.1093/biolinnean/blad127",
+      "researchgate": "https://www.researchgate.net/publication/374167171"
+    },
+    {
+      "type": "article",
+      "year": 2022,
+      "access": "open",
+      "title": "Deconstructing the dimensions of alpha diversity in squamate reptiles (Reptilia: Squamata) across the Americas.",
+      "authors": "Vásquez-Restrepo, J. D., Ochoa-Ochoa, L. M., Flores-Villela, O. & Velasco, J. A.",
+      "source": "Global Ecology and Biogeography, 32(2): 250–266.",
+      "publisher": "https://doi.org/10.1111/geb.13617",
+      "researchgate": "https://www.researchgate.net/publication/365893758"
+    },
+    {
+      "type": "article",
+      "year": 2022,
+      "access": "open",
+      "title": "Notes on the distribution, morphological variation, and mechanoreceptors of <i>Tretanorhinus nigroluteus</i> (Serpentes: Dipsadidae) in Colombia.",
+      "authors": "García-Cobos, D. & Vásquez-Restrepo, J. D.",
+      "source": "Biota Colombiana, 23(1): e943.",
+      "publisher": "https://doi.org/10.21068/2539200X.943",
+      "researchgate": "https://www.researchgate.net/publication/354282957"
+    },
+    {
+      "type": "article",
+      "year": 2021,
+      "access": "open",
+      "title": "Inclusion is not representativeness: the context of Colombian samples in the taxonomic and systematic mid-large herpetological literature.",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "Revista Latinoamericana de Herpetología, 4(2): 236–247.",
+      "publisher": "https://doi.org/10.22201/fc.25942158e.2021.02.281",
+      "researchgate": "https://www.researchgate.net/publication/356640077"
+    },
+    {
+      "type": "article",
+      "year": 2021,
+      "access": "open",
+      "title": "Fantastic lizards and where to find them: cis-Andean microteiids (Squamata: Alopoglossidae & Gymnophthalmidae) from the Colombian Orinoquia and Amazonia.",
+      "authors": "Diago-Toro, M. F., García-Cobos, D., Brigante-Luna, G. D. & Vásquez-Restrepo, J. D.",
+      "source": "Zootaxa, 5067(3): 377–400.",
+      "publisher": "https://doi.org/10.11646/zootaxa.5067.3.3",
+      "researchgate": "https://www.researchgate.net/publication/356116545"
+    },
+    {
+      "type": "article",
+      "year": 2021,
+      "access": "open",
+      "title": "35 years behind the scenes: range extension of the rare Gro's manticore, <i>Morunasaurus groi</i> (Squamata, Hoplocercidae), in Colombia.",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "Papéis Avulsos de Zoología, 61: e2021616.",
+      "publisher": "https://doi.org/10.11606/1807-0205/2021.61.63",
+      "researchgate": "https://www.researchgate.net/publication/353588405"
+    },
+    {
+      "type": "article",
+      "year": 2020,
+      "access": "open",
+      "title": "Description of the striking ontogenetic colour variation of <i>Anadia antioquensis</i> (Squamata: Gymnophthalmidae), with new data on its morphology, distribution, and microhabitat use.",
+      "authors": "Vásquez-Restrepo, J. D. & Rivera-Prieto, D. A.",
+      "source": "Herpetology Notes, 13: 593–597.",
+      "publisher": "https://www.biotaxa.org/hn/article/view/55854",
+      "researchgate": "https://www.researchgate.net/publication/343449101"
+    },
+    {
+      "type": "article",
+      "year": 2020,
+      "access": "open",
+      "title": "Validating the two records of Mocquard's Swampsnake, <i>Tretanorhinus mocquardi</i> Bocourt 1891 (Dipsadidae), in Colombia.",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "Reptiles and Amphibians, 27(2): 314–317.",
+      "publisher": "https://doi.org/10.17161/randa.v27i2.14484",
+      "researchgate": "https://www.researchgate.net/publication/343350780"
+    },
+    {
+      "type": "article",
+      "year": 2020,
+      "access": "open",
+      "title": "Filling the gaps in a highly diverse Neotropical lizard lineage: a new and endemic genus of Cercosaurinae (Squamata: Gymnophthalmidae) with the description of two new species from the Northern Andes of Colombia.",
+      "authors": "Fang, J., Vásquez-Restrepo, J. D. & Daza, J. M.",
+      "source": "Systematics and Biodiversity, 18(5): 417–433.",
+      "publisher": "https://doi.org/10.1080/14772000.2020.1783714",
+      "researchgate": "https://www.researchgate.net/publication/343016614"
+    },
+    {
+      "type": "article",
+      "year": 2020,
+      "access": "open",
+      "title": "Breve contexto legal y conceptual de la tenencia de animales domésticos, silvestres y exóticos en Colombia.",
+      "authors": "Vásquez-Restrepo, J. D. & Rubio-Rocha, L.",
+      "source": "Forum, 17: 72–93.",
+      "publisher": "https://doi.org/10.15446/frdcp.n17.79678",
+      "researchgate": "https://www.researchgate.net/publication/340634530"
+    },
+    {
+      "type": "article",
+      "year": 2020,
+      "access": "open",
+      "title": "<i>Tantilla supracincta</i>: Habitat.",
+      "authors": "Gómez-Rincón, M. T. & Vásquez-Restrepo, J. D.",
+      "source": "Herpetological Review, 51(1): 157.",
+      "researchgate": "https://www.researchgate.net/publication/339943371"
+    },
+    {
+      "type": "article",
+      "year": 2020,
+      "access": "open",
+      "title": "Phylogeny, taxonomy and distribution of the Neotropical lizard genus <i>Echinosaura</i> (Squamata, Gymnophthalmidae), with the description of two new genera in Cercosaurinae.",
+      "authors": "Vásquez-Restrepo, J. D., Ibáñez, R., Sánchez-Pacheco, S. & Daza, J. M.",
+      "source": "Zoological Journal of the Linnean Society, 189: 287–314.",
+      "publisher": "https://doi.org/10.1093/zoolinnean/zlz124",
+      "researchgate": "https://www.researchgate.net/publication/337922178"
+    },
+    {
+      "type": "article",
+      "year": 2018,
+      "access": "open",
+      "title": "Confirming the presence of a fourth species of non-native house gecko of the genus <i>Hemidactylus</i> Oken, 1817 (Squamata, Gekkonidae) in Colombia.",
+      "authors": "Vásquez-Restrepo, J. D. & Lapwong Y.",
+      "source": "Check List, 14(4): 665–669.",
+      "publisher": "https://doi.org/10.15560/14.4.665",
+      "researchgate": "https://www.researchgate.net/publication/326958065"
+    },
+    {
+      "type": "article",
+      "year": 2017,
+      "access": "open",
+      "title": "On geographic distribution and morphological variation of the poorly known lizard <i>Anolis anoriensis</i> (Squamata: Dactyloidae).",
+      "authors": "Marín, C. M., Vásquez-Restrepo, J. D., Sepúlveda, J. D. & Daza, J. M.",
+      "source": "Herpetology Notes, 10: 643–645.",
+      "publisher": "https://www.biotaxa.org/hn/article/view/32301",
+      "researchgate": "https://www.researchgate.net/publication/321148927"
+    },
+    {
+      "type": "book",
+      "year": 2026,
+      "access": "closed",
+      "title": "The climatic niche evolution of South American squamates (Reptilia: Squamata).",
+      "authors": "Velasco, J. A., Vásquez-Restrepo, J. D. & Salazar, J. C.",
+      "source": "In: Urbina-Cardona, J. N., Navas, C. A., Catenazzi, A. & Piantoni, C. (Eds). <i>Andean Herpetofauna: Explorations of Diversity, Ecology, and Conservation</i>. Springer Nature, Cham, Switzerland.",
+      "publisher": "https://doi.org/10.1007/978-3-032-00074-3_6"
+    },
+    {
+      "type": "book",
+      "year": 2026,
+      "access": "closed",
+      "title": "Andean snakes: understanding biodiversity knowledge shortfalls.",
+      "authors": "Díaz-Ricaurte, J. C., Vásquez-Restrepo, J. D., Carrasco, P. A., Serrano, F. C., Navarro-Morales, A., Antúnez-Fonseca, C. A. & Martins, M.",
+      "source": "In: Urbina-Cardona, J. N., Navas, C. A., Catenazzi, A. & Piantoni, C. (Eds). <i>Andean Herpetofauna: Explorations of Diversity, Ecology, and Conservation</i>. Springer Nature, Cham, Switzerland.",
+      "publisher": "https://doi.org/10.1007/978-3-032-00074-3_17"
+    },
+    {
+      "type": "book",
+      "year": 2026,
+      "access": "open",
+      "title": "<i>Bothrocophias myersi</i>.",
+      "authors": "Vásquez-Restrepo, J. D. & Bocanumenth, D.",
+      "source": "In: Angarita-Sierra et al. (Eds). <i>Bites, venoms and venomous snakes of Colombia</i>. Instituto Nacional de Salud, Bogotá."
+    },
+    {
+      "type": "book",
+      "year": 2026,
+      "access": "open",
+      "title": "<i>Dryophylax gambotensis</i>.",
+      "authors": "Gómez-Rincón, M. T., García-Cobos, D. & Vásquez-Restrepo, J. D.",
+      "source": "In: Angarita-Sierra et al. (Eds). <i>Bites, venoms and venomous snakes of Colombia</i>. Instituto Nacional de Salud, Bogotá.",
+      "publisher": "https://doi.org/10.33610/810004ynznnv",
+      "researchgate": "https://www.researchgate.net/publication/397305764"
+    },
+    {
+      "type": "book",
+      "year": 2026,
+      "access": "open",
+      "title": "<i>Micrurus medemi</i>.",
+      "authors": "Vásquez-Restrepo, J. D., Bocanumenth, D. & Rincón-Aranguri, M. T.",
+      "source": "In: Angarita-Sierra et al. (Eds). <i>Bites, venoms and venomous snakes of Colombia</i>. Instituto Nacional de Salud, Bogotá.",
+      "publisher": "https://doi.org/10.33610/230676ybescy",
+      "researchgate": "https://www.researchgate.net/publication/397305832"
+    },
+    {
+      "type": "book",
+      "year": 2026,
+      "access": "open",
+      "title": "<i>Micrurus surinamensis</i>.",
+      "authors": "García-Cobos, D., Rojas-Morales, J. & Vásquez-Restrepo, J. D.",
+      "source": "In: Angarita-Sierra et al. (Eds). <i>Bites, venoms and venomous snakes of Colombia</i>. Instituto Nacional de Salud, Bogotá.",
+      "publisher": "https://doi.org/10.33610/211012npyyfn",
+      "researchgate": "https://www.researchgate.net/publication/397305589"
+    },
+    {
+      "type": "book",
+      "year": 2019,
+      "access": "open",
+      "title": "<i>Urotheca fulviceps</i> (Cope, 1886).",
+      "authors": "Toro-Cardona, F. A. & Vásquez-Restrepo, J. D.",
+      "source": "In: <i>Catálogo de anfibios y reptiles de Colombia, 5(2)</i>. Asociación Colombiana de Herpetología, Santiago de Cali.",
+      "researchgate": "https://www.researchgate.net/publication/339828658"
+    },
+    {
+      "type": "book",
+      "year": 2019,
+      "access": "open",
+      "title": "<i>Rhadinaea decorata</i> (Günther, 1858).",
+      "authors": "Vásquez-Restrepo, J. D. & Toro-Cardona, F. A.",
+      "source": "In: <i>Catálogo de anfibios y reptiles de Colombia, 5(1)</i>. Asociación Colombiana de Herpetología, Carmen de Viboral.",
+      "researchgate": "https://www.researchgate.net/publication/333772474"
+    },
+    {
+      "type": "book",
+      "year": 2018,
+      "access": "open",
+      "title": "<i>Anolis agassizi</i> Stejneger, 1900.",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "In: <i>Catálogo de anfibios y reptiles de Colombia, 4(3)</i>. Asociación Colombiana de Herpetología, Carmen de Viboral.",
+      "researchgate": "https://www.researchgate.net/publication/329116552"
+    },
+    {
+      "type": "book",
+      "year": 2018,
+      "access": "closed",
+      "title": "Guía de las serpientes del Valle de Aburrá.",
+      "authors": "Vásquez-Restrepo, J. D., Toro-Cardona, F. A., Alzate-Basto, E. & Rubio-Rocha, L.",
+      "source": "Editorial CES, Medellín. 158 pp.",
+      "publisher": "https://editorial.ces.edu.co/libros/guia-de-las-serpientes-del-valle-de-aburra"
+    },
+    {
+      "type": "preprint",
+      "year": 2024,
+      "access": "open",
+      "title": "A dataset containing speciation rates, uncertainty, and presence-absence matrices for more than 34,000 vertebrate species.",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "bioRxiv.",
+      "publisher": "https://doi.org/10.1101/2024.04.09.588748",
+      "researchgate": "https://www.researchgate.net/publication/379811232"
+    },
+    {
+      "type": "outreach",
+      "year": 2025,
+      "access": "open",
+      "title": "Colores, tamaños y formas: la diversidad de los reptiles de México.",
+      "authors": "Ochoa-Ochoa, L. M., Ramírez-Arce, D. G. & Vásquez-Restrepo, J. D.",
+      "source": "Revista Ciencia, 76(2): 134–139.",
+      "researchgate": "https://www.researchgate.net/publication/390425911"
+    },
+    {
+      "type": "outreach",
+      "year": 2022,
+      "access": "open",
+      "title": "Un cuento detectivesco: el caso del colector misterioso.",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "Eco-Lógico, 3(2): 106–111.",
+      "researchgate": "https://www.researchgate.net/publication/364240022"
+    },
+    {
+      "type": "key",
+      "year": 2025,
+      "access": "open",
+      "title": "Clave para las familias y géneros de serpientes en Colombia (V.202507).",
+      "authors": "Vásquez-Restrepo, J. D.",
+      "source": "Self-published (non-peer reviewed).",
+      "researchgate": "https://www.researchgate.net/publication/342672299"
+    }
+  ]
+}

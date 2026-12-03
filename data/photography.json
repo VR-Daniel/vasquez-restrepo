@@ -1,0 +1,16 @@
+{
+  "_help": "Photo carousel. 'file' is relative to the site root. 'species' is shown in italics, followed by 'place'.",
+
+  "photos": [
+    { "file": "images/gallery/photo1.jpg",  "species": "Cercosaura argulus",          "place": "San Rafael, Antioquia, Colombia" },
+    { "file": "images/gallery/photo2.jpg",  "species": "Lampropeltis micropholis",    "place": "Caldas, Antioquia, Colombia" },
+    { "file": "images/gallery/photo3.jpg",  "species": "Echinosaura embera",          "place": "Carmen de Atrato, Chocó, Colombia" },
+    { "file": "images/gallery/photo4.jpg",  "species": "Phyllobates aurotaenia",      "place": "Carmen de Atrato, Chocó, Colombia" },
+    { "file": "images/gallery/photo5.jpg",  "species": "Caiman crocodilus fuscus",    "place": "Puerto Libertador, Córdoba, Colombia" },
+    { "file": "images/gallery/photo6.jpg",  "species": "Loxopholis rugiceps",         "place": "San Carlos, Antioquia, Colombia" },
+    { "file": "images/gallery/photo7.jpg",  "species": "Chilabothrus striatus",       "place": "Jarabacoa, Dominican Republic" },
+    { "file": "images/gallery/photo8.jpg",  "species": "Sphaerodactylus difficilis",  "place": "Jarabacoa, Dominican Republic" },
+    { "file": "images/gallery/photo9.jpg",  "species": "Enyalioides groi",            "place": "San Carlos, Antioquia, Colombia" },
+    { "file": "images/gallery/photo10.jpg", "species": "Anolis mariarum",             "place": "Medellín, Antioquia, Colombia" }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "_help": "Resources page. Shown in the order written here. 'tags' builds the filter buttons automatically. Each link has a language (es | en) that sets its button label. Descriptions may contain HTML links.",
+
+  "tutorials": [
+    {
+      "name": "tree2go",
+      "description": {
+        "en": "tree2go is a tool for viewing and editing phylogenetic trees and networks, and turning them into publication-ready figures. It brings together, in one place, many of the customization options that are otherwise spread across different programs or that require writing code.",
+        "es": "tree2go es una herramienta para visualizar y editar árboles y redes filogenéticas, y convertirlos en figuras listas para publicar. Reúne en un solo lugar muchas de las opciones de personalización que de otro modo están repartidas entre distintos programas o que requieren escribir código."
+      },
+      "links": [
+        { "lang": "es", "url": "https://vr-daniel.github.io/tree2go/#tutorial/es/01-basic-editing" },
+        { "lang": "en", "url": "https://vr-daniel.github.io/tree2go/#tutorial/en/01-basic-editing" }
+      ],
+      "tags": ["tree2go"]
+    },
+    {
+      "name": { "en": "Introduction to R", "es": "Introducción a R" },
+      "description": {
+        "en": "In this tutorial we cover some basics of R programming: creating variables in different dimensions, variable types, loading external data, indexing, iterative loops and conditionals, and some functions that will be very useful.",
+        "es": "En este tutorial veremos algunas cuestiones básicas de la programación en R. Por ejemplo, cómo crear variables en diferentes dimensiones, tipos de variables, cómo cargar datos externos, indexado, ciclos iterantes y condicionales, y algunas funciones que nos serán de mucha utilidad."
+      },
+      "links": [
+        { "lang": "es", "url": "https://vr-daniel.github.io/Tutoriales-R/Introducci%C3%B3n%20a%20R/docs/Introducci%C3%B3n-a-R.html" }
+      ],
+      "tags": ["R"]
+    },
+    {
+      "name": { "en": "Alpha Diversity Analysis", "es": "Análisis de diversidad alfa" },
+      "description": {
+        "en": "A short semi-guided course on biological diversity analysis, covering the theoretical and practical foundations behind diversity analyses: indices, estimators, accumulation and rarefaction curves, true diversities, and diversity profiles.",
+        "es": "Este es un pequeño curso semidirigido sobre análisis de diversidad biológica, en el que abordaremos los fundamentos teóricos y prácticos detrás de los análisis de diversidad: índices, estimadores, curvas de acumulación y rarefacción, diversidades verdaderas y perfiles de diversidad."
+      },
+      "links": [
+        { "lang": "es", "url": "https://vr-daniel.github.io/Tutoriales-R/Diversidad%20en%20R/docs/U1P1.html" }
+      ],
+      "tags": ["R"]
+    },
+    {
+      "name": { "en": "Phylogenetic Community Ecology", "es": "Ecología filogenética de comunidades" },
+      "description": {
+        "en": "In this section you will find tutorials related to the analysis of ecological and phylogenetic data in a spatial context.",
+        "es": "En esta sección subiré algunos tutoriales relacionados al análisis de datos ecológicos y filogenéticos en el contexto espacial."
+      },
+      "links": [
+        { "lang": "es", "url": "https://vr-daniel.github.io/Tutoriales-R/Ecolog%C3%ADa%20filogen%C3%A9tica%20de%20comunidades/docs/PhyloComm-I.html" }
+      ],
+      "tags": ["R"]
+    },
+    {
+      "name": { "en": "IUCN Extinction Risk Assessment", "es": "Evaluación del riesgo de extinción UICN" },
+      "description": {
+        "en": "A short tutorial applying the methodology of <a href=\"https://www.mapress.com/zt/article/view/zootaxa.5583.1.7\" target=\"_blank\">Vásquez-Restrepo & Daza (2025)</a> for extinction risk assessment under IUCN criterion B, using forest cover change as a proxy for habitat quality reduction.",
+        "es": "Un pequeño tutorial aplicando la metodología de <a href=\"https://www.mapress.com/zt/article/view/zootaxa.5583.1.7\" target=\"_blank\">Vásquez-Restrepo y Daza (2025)</a> para la evaluación del riesgo de extinción según los criterios B de la UICN, utilizando el cambio en la cobertura de bosque como un proxy de la reducción en la calidad del hábitat."
+      },
+      "links": [
+        { "lang": "es", "url": "https://vr-daniel.github.io/Tutoriales-R/Evaluaci%C3%B3n%20del%20riesgo%20de%20extinci%C3%B3n%20UICN/docs/ESP.html" },
+        { "lang": "en", "url": "https://vr-daniel.github.io/Tutoriales-R/Evaluaci%C3%B3n%20del%20riesgo%20de%20extinci%C3%B3n%20UICN/docs/ENG.html" }
+      ],
+      "tags": ["R"]
+    }
+  ]
+}

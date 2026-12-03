@@ -1,0 +1,52 @@
+{
+  "_help": "Teaching page. Courses are shown in the order written here. term: spring | summer | fall | winter. level: undergrad | graduate | mixed. dedication: partial | full. Any other text is shown as written. Each testimonial's 'course' must match a course 'id'.",
+
+  "courses": [
+    {
+      "id": "tropical",
+      "name": { "en": "Tropical Biology", "es": "Biología tropical" },
+      "department": { "en": "Department of Ecology and Evolutionary Biology", "es": "Departamento de Ecología y Biología Evolutiva" },
+      "institution": { "en": "Princeton University", "es": "Universidad de Princeton" },
+      "term": "spring", "year": 2027,
+      "level": "undergrad", "dedication": "partial"
+    },
+    {
+      "id": "conservation",
+      "name": { "en": "Conservation Biology", "es": "Biología de la conservación" },
+      "department": { "en": "Department of Ecology and Evolutionary Biology", "es": "Departamento de Ecología y Biología Evolutiva" },
+      "institution": { "en": "Princeton University", "es": "Universidad de Princeton" },
+      "term": "fall", "year": 2025,
+      "level": "undergrad", "dedication": "partial"
+    },
+    {
+      "id": "vertebrate",
+      "name": { "en": "Vertebrate Comparative Anatomy and Physiology", "es": "Anatomía y fisiología comparada de vertebrados" },
+      "short": { "en": "Vertebrate Comparative Anatomy", "es": "Anatomía comparada de vertebrados" },
+      "department": { "en": "Department of Ecology and Evolutionary Biology", "es": "Departamento de Ecología y Biología Evolutiva" },
+      "institution": { "en": "Princeton University", "es": "Universidad de Princeton" },
+      "term": "spring", "year": 2025,
+      "level": "undergrad", "dedication": "partial"
+    },
+    {
+      "id": "climate",
+      "name": { "en": "Tools for Assessing the Impacts of Climate Change on Natural and Human Systems", "es": "Herramientas para evaluar los impactos del cambio climático en sistemas naturales y humanos" },
+      "department": { "en": "Institute of Atmospheric Sciences and Climate Change", "es": "Instituto de Ciencias de la Atmósfera y Cambio Climático" },
+      "institution": { "en": "National Autonomous University of Mexico", "es": "Universidad Nacional Autónoma de México" },
+      "term": "fall", "year": 2022,
+      "level": "mixed", "dedication": "partial"
+    }
+  ],
+
+  "testimonials": [
+    { "course": "conservation", "quote": "He was seriously awesome. You can just tell he loves teaching and puts himself in the shoes of the students to carefully choose his words to keep us engaged. Really loved Daniel! Precepts were amazing!" },
+    { "course": "vertebrate", "quote": "Daniel is incredibly knowledgeable and helped clarify many of the questions we had during lab about unusual structures." },
+    { "course": "conservation", "quote": "Daniel was great, made the precept approachable and interesting. Really took us beyond the material and helped us see the real world applications. Made it a point to teach us to question things and form our own opinions." },
+    { "course": "vertebrate", "quote": "Daniel, Amy, Katherine, and Mary were an integral part of this course and lab portion. They helped us so much during lab and explained the material we learned from lecture in such an easy way. They made the labs a 10/10 experience." },
+    { "course": "conservation", "quote": "Daniel acted as a great mediator between the professor and students. He contributed great insight with his own experience and knowledge, but also was approachable and responsive." },
+    { "course": "conservation", "quote": "Daniel is amazing! He puts in so much effort into his part of the course, both through engaging precepts and very extensive feedback on precept assignments. Great guy!" },
+    { "course": "conservation", "quote": "Daniel was extremely knowledgeable and patient. The precepts were great." },
+    { "course": "conservation", "quote": "He is very engaging and wants us to understand the concepts as much as possible. Offers guidance any time you ask for it." },
+    { "course": "conservation", "quote": "Very good quality, very supportive and well taught." },
+    { "course": "conservation", "quote": "Daniel is an excellent preceptor who really cares that I learned and engaged with the materials. He always provided extensive comments to everyone's response to precept questions." }
+  ]
+}

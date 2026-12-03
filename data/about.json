@@ -1,0 +1,92 @@
+{
+  "_help": "About Me page. Texts with en/es are shown according to the language button. 'places' are the points on the map (use real latitude/longitude, the page converts them); they are joined by lines in the order written here. Each lab in 'labs' points to a place by its id.",
+
+  "bio": [
+    {
+      "en": "Hello! My name is Daniel. I am a Colombian biologist interested in large-scale ecological and evolutionary processes. My research focuses on understanding the eco-evolutionary drivers that shape patterns of species diversity. I am also actively involved in the taxonomy and systematics of Neotropical reptiles, with a particular focus on snakes and gymnophthalmid lizards.",
+      "es": "¡Hola! Mi nombre es Daniel. Soy un biólogo colombiano interesado en procesos ecológicos y evolutivos a gran escala. Mi investigación se enfoca en comprender los factores eco-evolutivos que moldean los patrones de diversidad de especies. También participo activamente en la taxonomía y sistemática de reptiles neotropicales, con un enfoque particular en serpientes y lagartos gymnophthalmidos."
+    },
+    {
+      "en": "I love scientific outreach and believe in the power of open data to reduce barriers to scientific knowledge. I am also an enthusiastic programmer with a passion for automating workflows.",
+      "es": "Me apasiona la divulgación científica y creo en el poder de los datos abiertos para reducir barreras de acceso al conocimiento científico. También soy un programador entusiasta con pasión por automatizar procesos."
+    }
+  ],
+
+  "education": [
+    {
+      "degree": { "en": "Ph.D. in Ecology and Evolutionary Biology", "es": "Doctorado en Ecología y Biología Evolutiva" },
+      "school": { "en": "Princeton University, United States", "es": "Universidad de Princeton, Estados Unidos" },
+      "years": { "en": "2024 – Present", "es": "2024 – Presente" }
+    },
+    {
+      "degree": { "en": "MSc. in Ecology & Evolutionary Biology (incidental)", "es": "Maestría en Ecología y Biología Evolutiva (incidental)" },
+      "school": { "en": "Princeton University, United States", "es": "Universidad de Princeton, Estados Unidos" },
+      "years": "2024 – 2026"
+    },
+    {
+      "degree": { "en": "MSc. in Biological Sciences", "es": "Maestría en Ciencias Biológicas" },
+      "school": { "en": "National Autonomous University of Mexico, Mexico", "es": "Universidad Nacional Autónoma de México, México" },
+      "years": "2021 – 2023"
+    },
+    {
+      "degree": { "en": "BSc. in Biology", "es": "Biología" },
+      "school": { "en": "University of Antioquia, Colombia", "es": "Universidad de Antioquia, Colombia" },
+      "years": "2012 – 2018"
+    }
+  ],
+
+  "places": [
+    {
+      "id": "medellin",
+      "lat": 6.2442, "lon": -75.5812,
+      "city": { "en": "Medellín, Colombia", "es": "Medellín, Colombia" },
+      "institution": { "en": "University of Antioquia", "es": "Universidad de Antioquia" },
+      "years": "2012 – 2018"
+    },
+    {
+      "id": "cdmx",
+      "lat": 19.4326, "lon": -99.1332,
+      "city": { "en": "Mexico City, Mexico", "es": "Ciudad de México, México" },
+      "institution": { "en": "UNAM", "es": "UNAM" },
+      "years": "2021 – 2023"
+    },
+    {
+      "id": "princeton",
+      "lat": 40.3431, "lon": -74.6551,
+      "city": { "en": "Princeton, USA", "es": "Princeton, EE. UU." },
+      "institution": { "en": "Princeton University", "es": "Universidad de Princeton" },
+      "years": { "en": "2024 – present", "es": "2024 – presente" }
+    }
+  ],
+
+  "labs": [
+    {
+      "place": "princeton",
+      "name": "Simões Lab",
+      "dept": { "en": "Dept. of Ecology & Evolutionary Biology", "es": "Depto. de Ecología y Biología Evolutiva" },
+      "institution": { "en": "Princeton University · United States", "es": "Universidad de Princeton · Estados Unidos" },
+      "years": { "en": "2024 – Present", "es": "2024 – Presente" }
+    },
+    {
+      "place": "cdmx",
+      "name": "Museo de Zoología \"Alfonso L. Herrera\"",
+      "dept": "Laboratorio de Herpetología",
+      "institution": { "en": "National Autonomous University of Mexico · Mexico", "es": "Universidad Nacional Autónoma de México · México" },
+      "years": "2021 – 2023"
+    },
+    {
+      "place": "medellin",
+      "name": "Museo de Herpetología Universidad de Antioquia",
+      "dept": "Grupo Herpetológico de Antioquia",
+      "institution": { "en": "University of Antioquia · Colombia", "es": "Universidad de Antioquia · Colombia" },
+      "years": "2016 – 2018"
+    },
+    {
+      "place": "medellin",
+      "name": "Serpentario Universidad de Antioquia",
+      "dept": { "en": "Grupo de Ofidismo & Escorpionismo", "es": "Grupo de Ofidismo y Escorpionismo" },
+      "institution": { "en": "University of Antioquia · Colombia", "es": "Universidad de Antioquia · Colombia" },
+      "years": "2013 – 2016"
+    }
+  ]
+}
